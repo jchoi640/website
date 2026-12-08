@@ -128,6 +128,15 @@
     header.hero h1 { font-size: 34px; }
     .timeline .row { grid-template-columns: 1fr; gap: 2px; }
   }
+  .paper { display: flex; gap: 20px; align-items: flex-start; }
+.thumb {
+  flex: 0 0 110px; display: block; border: 1px solid var(--rule);
+  border-radius: 4px; overflow: hidden; background: #fff;
+  box-shadow: 0 1px 3px rgba(0,0,0,.08); transition: transform .15s, box-shadow .15s;
+}
+.thumb:hover { transform: translateY(-2px); box-shadow: 0 4px 12px rgba(0,0,0,.15); }
+.thumb canvas, .thumb img { width: 100%; display: block; }
+@media (max-width: 600px) { .thumb { flex-basis: 80px; } }
 </style>
 </head>
 <body>
@@ -185,19 +194,11 @@ general version of the Erd˝os–R´enyi graph with a planted independent set, w
 explored for edge density values of {0, 1} by Borgs-Chayes-Gaudio-Sen, 2025. We experimented with a more generalized set
 up that involves interior values of (0, 1), and provided a convergence rule for the reparameterized
 entropy function ψp– the convexity of which controls the behavior of the re-entrant phase transition. The paper is still a draft
-and is expected to be arXiv ready by January. 
-      <div class="item paper">
-  <a class="thumb" href="assets/graphon-ldp.pdf" target="_blank">
-    <canvas data-pdf="assets/graphon-ldp.pdf"></canvas>
-  </a>
-  <div>
-    <h3>Large Deviations for Two-Block Graphons with Triangle Constraints
-      <span class="status">In preparation</span></h3>
-    <div class="meta">Jesse Choi, Ankan Ganguly</div>
-    <p>Your abstract here.</p>
-    <div class="actions"><a href="assets/graphon-ldp.pdf">PDF</a></div>
+and is expected to be arXiv ready by January. </p>
+      <div class="actions"><a href="assets/graphon-ldp.pdf">PDF</a></div>
   </div>
 </div>
+ 
 
   <!-- ============ PROJECTS ============ -->
   <section id="projects">
@@ -276,5 +277,19 @@ and is expected to be arXiv ready by January.
 </footer>
 
 <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+    <script type="module">
+  import * as pdfjsLib from 'https://cdnjs.cloudflare.com/ajax/libs/pdf.js/4.4.168/pdf.min.mjs';
+  pdfjsLib.GlobalWorkerOptions.workerSrc =
+    'https://cdnjs.cloudflare.com/ajax/libs/pdf.js/4.4.168/pdf.worker.min.mjs';
+  for (const c of document.querySelectorAll('canvas[data-pdf]')) {
+    try {
+      const pdf = await pdfjsLib.getDocument(c.dataset.pdf).promise;
+      const page = await pdf.getPage(1);
+      const vp = page.getViewport({ scale: 0.5 });
+      c.width = vp.width; c.height = vp.height;
+      await page.render({ canvasContext: c.getContext('2d'), viewport: vp }).promise;
+    } catch (e) { console.error('Thumbnail failed:', e); }
+  }
+</script>
 </body>
 </html>

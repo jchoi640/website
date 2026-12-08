@@ -159,7 +159,7 @@
     <h1>Jesse Choi</h1>
     <p class="tagline">Probability · Statistics · Quantitative Finance</p>
     <p>
-      I'm a recent graduate of Boston University's Faculty of Computing &amp; Data Science
+      I'm a recent graduate of Boston University's College of Computing &amp; Data Science
       (B.S. Data Science, 2026). I'm interested in probability and random graphs,
       in particular large deviations for graphons, and in quantitative models for finance.
     </p>
@@ -171,7 +171,7 @@
     <div class="links">
       <!-- EDIT: replace with your real links -->
       <a href="mailto:jchoi640@gmail.com">Email</a>
-      <a href="assets/Jesse (Jungwon) Choi Resume 2 copy.pdf">CV</a>
+      <a href="assets/Jesse%20(Jungwon)%20Choi%20Resume%202%20copy.pdf">CV</a>
       <a href="https://github.com/jchoi640">GitHub</a>
       <a href="https://www.linkedin.com/in/jesse-jungwon-choi">LinkedIn</a>
     </div>
@@ -183,22 +183,28 @@
   <section id="papers">
     <h2>Papers</h2>
 
-    <div class="item">
-      <h3>Large Deviations for Two-Block Graphons with Triangle Constraints
-        <span class="status">In preparation</span></h3>
-      <div class="meta">Jesse Choi, Ankan Ganguly</div>
-      <p>
-        In this paper, we study an optimization problem involving large deviations of dense stochastic
-block models. We numerically verify the ”re-entrant phase transition” phenomena for a more
-general version of the Erd˝os–R´enyi graph with a planted independent set, which was previously
-explored for edge density values of {0, 1} by Borgs-Chayes-Gaudio-Sen, 2025. We experimented with a more generalized set
-up that involves interior values of (0, 1), and provided a convergence rule for the reparameterized
-entropy function ψp– the convexity of which controls the behavior of the re-entrant phase transition. The paper is still a draft
-and is expected to be arXiv ready by January. </p>
-      <div class="actions"><a href="assets/RoughDraft3.pdf">PDF</a></div>
-  </div>
-</div>
- 
+    <div class="item paper">
+      <a class="thumb" href="assets/RoughDraft3.pdf" target="_blank">
+        <canvas data-pdf="assets/RoughDraft3.pdf"></canvas>
+      </a>
+      <div>
+        <h3>Large Deviations for Two-Block Graphons with Triangle Constraints
+          <span class="status">In preparation</span></h3>
+        <div class="meta">Jesse Choi, Ankan Ganguly</div>
+        <p>
+          In this paper, we study an optimization problem involving large deviations of dense stochastic
+          block models. We numerically verify the &ldquo;re-entrant phase transition&rdquo; phenomenon for a more
+          general version of the Erd&#337;s&ndash;R&eacute;nyi graph with a planted independent set, which was previously
+          explored for edge density values of {0, 1} by Borgs&ndash;Chayes&ndash;Gaudio&ndash;Sen (2025). We experiment with a
+          more general setup that involves interior values in (0, 1), and provide a convergence rule for the
+          reparameterized entropy function &psi;<sub>p</sub>, whose convexity controls the behavior of the
+          re-entrant phase transition. The paper is still a draft and is expected to be arXiv-ready by January.
+        </p>
+        <div class="actions"><a href="assets/RoughDraft3.pdf" target="_blank">PDF</a></div>
+      </div>
+    </div>
+
+  </section>
 
   <!-- ============ PROJECTS ============ -->
   <section id="projects">
@@ -215,7 +221,7 @@ and is expected to be arXiv ready by January. </p>
         <span class="tag">Python</span><span class="tag">Time series</span><span class="tag">Macro-finance</span>
       </div>
       <div class="actions">
-        <<a href="https://github.com/jchoi640/ALERT-Anomaly-Learning-via-Eigen-Residual-Regime-Tracking">Code</a>
+        <a href="https://github.com/jchoi640/ALERT-Anomaly-Learning-via-Eigen-Residual-Regime-Tracking">Code</a>
         <!-- <a href="assets/alert-report.pdf">Report</a> -->
       </div>
     </div>
@@ -251,7 +257,7 @@ and is expected to be arXiv ready by January. </p>
     <div class="row">
       <div class="when">2022 – 2026</div><!-- EDIT years -->
       <div class="what"><strong>Boston University</strong>, B.S. Data Science
-        <div>Faculty of Computing &amp; Data Science</div></div>
+        <div>College of Computing &amp; Data Science</div></div>
     </div>
     <div class="row">
       <div class="when">—</div>
@@ -277,7 +283,7 @@ and is expected to be arXiv ready by January. </p>
 </footer>
 
 <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
-    <script type="module">
+<script type="module">
   import * as pdfjsLib from 'https://cdnjs.cloudflare.com/ajax/libs/pdf.js/4.4.168/pdf.min.mjs';
   pdfjsLib.GlobalWorkerOptions.workerSrc =
     'https://cdnjs.cloudflare.com/ajax/libs/pdf.js/4.4.168/pdf.worker.min.mjs';

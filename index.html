@@ -210,31 +210,47 @@
   <section id="projects">
     <h2>Projects</h2>
 
-    <div class="item">
-      <h3>ALERT: A Financial Crisis Early-Warning Model</h3>
-      <div class="meta">Research project, Boston University</div>
-      <p>
-        A quantitative early-warning system that flags elevated financial-crisis risk
-        from macro-financial indicators. <!-- EDIT: data, method, results -->
-      </p>
-      <div class="tags">
-        <span class="tag">Python</span><span class="tag">Time series</span><span class="tag">Macro-finance</span>
-      </div>
-      <div class="actions">
-        <a href="https://github.com/jchoi640/ALERT-Anomaly-Learning-via-Eigen-Residual-Regime-Tracking">Code</a>
-        <!-- <a href="assets/alert-report.pdf">Report</a> -->
+    <div class="item paper">
+      <a class="thumb" href="assets/alert-report.pdf" target="_blank">
+        <canvas data-pdf="assets/alert-report.pdf"></canvas>
+      </a>
+      <div>
+        <h3>ALERT: A Financial Crisis Early-Warning Model</h3>
+        <div class="meta">Research project, Boston University</div>
+        <p>
+          I partnered up with a peer, and implemented a machine learning pipeline I learned in Professor Julio Castrillon's lab meetings. I 
+          used a Karhunen-Loeve Expansion to Hidden Markov Model pipline to develop a quantitative early-warning system that flags elevated 
+          financial-crisis risk from macro-financial indicators.
+        </p>
+        <div class="tags">
+          <span class="tag">Python</span><span class="tag">Time series</span><span class="tag">Macro-finance</span>
+        </div>
+        <div class="actions">
+          <a href="https://github.com/jchoi640/ALERT-Anomaly-Learning-via-Eigen-Residual-Regime-Tracking">Code</a>
+          <a href="assets/alert-report.pdf" target="_blank">Report</a>
+        </div>
       </div>
     </div>
 
-    <div class="item">
-      <h3>EV Battery Health Modeling</h3>
-      <div class="meta">ClearWatt</div>
-      <p>
-        Machine-learning and time-series models on electric-vehicle battery data.
-        <!-- EDIT: what you predicted, how, and impact (only what you're allowed to share) -->
-      </p>
-      <div class="tags">
-        <span class="tag">ML</span><span class="tag">Time series</span>
+    <div class="item paper">
+      <a class="thumb" href="assets/ev-battery.pdf" target="_blank">
+        <canvas data-pdf="assets/ev-battery.pdf"></canvas>
+      </a>
+      <div>
+        <h3>EV Battery Health Monitoring</h3>
+        <div class="meta">ClearWatt</div>
+        <p>
+          During my internship at the start up ClearWatt in London, I was tasked with creating an algorithm that detected charging sessions, 
+          battery health, and other user behavior from electic-vehicle battery data. I decided to create a dynamic detection algorithm for charging sessions
+          using a Hidden Markov Model and accompanied it with an uncertainty propagation algorithm to account for assumptions about the user's
+          battery health. 
+        </p>
+        <div class="tags">
+          <span class="tag">ML</span><span class="tag">Time series</span>
+        </div>
+        <div class="actions">
+          <a href="assets/Uncertainty Propagation for Battery Capacity (1).pdf" target="_blank">Report</a>
+        </div>
       </div>
     </div>
 

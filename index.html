@@ -8,7 +8,21 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
-<style>
+.hero-top {
+  display: flex; justify-content: space-between; align-items: center;
+  gap: 28px; margin-bottom: 8px;
+}
+.headshot {
+  width: 200px; height: 250px; flex: 0 0 200px;
+  border-radius: 6px; object-fit: cover;
+  border: 1px solid var(--rule);
+  box-shadow: 0 1px 4px rgba(0,0,0,.08);
+}
+@media (max-width: 600px) {
+  .hero-top { flex-direction: column-reverse; align-items: flex-start; gap: 18px; }
+  .headshot { width: 160px; height: 200px; flex-basis: auto; }
+}
+  <style>
   :root {
     --bg: #fbfaf7;
     --text: #1d1d1f;
@@ -154,10 +168,13 @@
 
 <main>
 
-  <!-- ============ ABOUT ============ -->
   <header class="hero">
-    <h1>Jesse Jungwon Choi</h1>
-    <p class="tagline">Probability · Statistics · Quantitative Finance</p>
+    <div class="hero-top">
+      <div>
+        <h1>Jesse Jungwon Choi</h1>
+      </div>
+      <img class="headshot" src="assets/photo.jpg" alt="Photo of Jesse Jungwon Choi">
+    </div>
     <p>
       I'm a recent graduate of Boston University's College of Computing &amp; Data Science
       (B.S. Data Science, 2026). I'm interested in probability and random graphs,
@@ -169,17 +186,12 @@
       DS 121 (Linear Algebra) at BU.
     </p>
     <div class="links">
-      <!-- EDIT: replace with your real links -->
       <a href="mailto:jchoi640@gmail.com">Email</a>
       <a href="assets/Jesse%20(Jungwon)%20Choi%20Resume%202%20copy.pdf">CV</a>
       <a href="https://github.com/jchoi640">GitHub</a>
       <a href="https://www.linkedin.com/in/jesse-jungwon-choi">LinkedIn</a>
     </div>
   </header>
-
-  <!-- ============ PAPERS ============
-       To add a paper: copy one <div class="item"> block and edit it.
-       Put PDFs in the assets/ folder and link them as assets/filename.pdf -->
   <section id="papers">
     <h2>Papers</h2>
 
@@ -206,7 +218,6 @@
 
   </section>
 
-  <!-- ============ PROJECTS ============ -->
   <section id="projects">
     <h2>Projects</h2>
 
@@ -255,24 +266,14 @@
       </div>
     </div>
 
-    <!-- Template:
-    <div class="item">
-      <h3>Project title</h3>
-      <div class="meta">Context · Year</div>
-      <p>One or two sentences on the problem, your approach, and the result.</p>
-      <div class="tags"><span class="tag">Tag</span></div>
-      <div class="actions"><a href="#">Code</a><a href="#">Write-up</a></div>
-    </div>
-    -->
-
   </section>
 
-  <!-- ============ EXPERIENCE ============ -->
   <section id="experience" class="timeline">
     <h2>Experience &amp; Education</h2>
 
     <div class="row">
-      <div class="when">2022 – 2026</div><!-- EDIT years -->
+      <div class="when">2022 – 2026</div>
+      
       <div class="what"><strong>Boston University</strong>, B.S. Data Science
         <div>College of Computing &amp; Data Science</div></div>
     </div>
